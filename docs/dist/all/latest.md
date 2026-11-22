@@ -1,10 +1,10 @@
-# 2026-11-21 分发包
+# 2026-11-22 分发包
 
 
 ## x
 
 ```
-HKUDS/nanobot · 50,248★
+HKUDS/nanobot · 50,258★
 
 Your lightweight open-source personal agent.
 
@@ -15,7 +15,7 @@ Your lightweight open-source personal agent.
 
 ---
 
-codewhale-hq/Codewhale · 41,193★
+codewhale-hq/Codewhale · 41,196★
 
 An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across sever
 
@@ -26,7 +26,7 @@ An open-source coding agent for your terminal, written in Rust. It works with an
 
 ---
 
-maximhq/bifrost · 9,854★
+maximhq/bifrost · 9,945★
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
@@ -40,12 +40,12 @@ Open-source, high-performance AI gateway that works as your LLM gateway, MCP gat
 ## zhihu
 
 ```
-# 2026-11-21 现成方案雷达：6 个方案的实际授权边界
+# 2026-11-22 现成方案雷达：6 个方案的实际授权边界
 
 每天扫一遍 GitHub，把每个方案的**代价、能拿到什么、证据在哪、有什么红线**列清楚。
 今天挑这 6 个说：
 
-## 1. HKUDS/nanobot（50,248★）
+## 1. HKUDS/nanobot（50,258★）
 
 Your lightweight open-source personal agent.
 
@@ -55,7 +55,7 @@ Your lightweight open-source personal agent.
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/HKUDS/nanobot
 
-## 2. codewhale-hq/Codewhale（41,193★）
+## 2. codewhale-hq/Codewhale（41,196★）
 
 An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across sever
 
@@ -65,7 +65,7 @@ An open-source coding agent for your terminal, written in Rust. It works with an
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/codewhale-hq/Codewhale
 
-## 3. maximhq/bifrost（9,854★）
+## 3. maximhq/bifrost（9,945★）
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
@@ -75,7 +75,7 @@ Open-source, high-performance AI gateway that works as your LLM gateway, MCP gat
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/maximhq/bifrost
 
-## 4. thedotmack/claude-mem（118,723★）
+## 4. thedotmack/claude-mem（118,916★）
 
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it
 
@@ -85,7 +85,7 @@ Persistent Context Across Sessions for Every Agent –  Captures everything your
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/thedotmack/claude-mem
 
-## 5. DeusData/codebase-memory-mcp（48,962★）
+## 5. DeusData/codebase-memory-mcp（49,011★）
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with 
 
@@ -95,7 +95,7 @@ Local code intelligence for developers and AI agents. Connect code, docs and inf
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/DeusData/codebase-memory-mcp
 
-## 6. firecrawl/firecrawl-mcp-server（7,871★）
+## 6. firecrawl/firecrawl-mcp-server（7,880★）
 
 Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, cra
 
@@ -116,9 +116,9 @@ Official Firecrawl MCP server, the context API for AI agents: search, scrape, an
 ## xiaohongshu
 
 ```
-选型踩坑｜2026-11-21 一次说清开源方案的授权边界
+选型踩坑｜2026-11-22 一次说清开源方案的授权边界
 
-扫了 300 个仓库，挑 6 个说透。
+扫了 301 个仓库，挑 6 个说透。
 很多人看 star 选型，其实最容易翻车的是授权。
 
 ⚠️ 这几个特别注意：
@@ -127,9 +127,9 @@ Official Firecrawl MCP server, the context API for AI agents: search, scrape, an
 · x1xhlol/system-prompts-and-models-of-ai-tools → 分发须开源
 
 ✅ 这几个可以放心用：
-· NousResearch/hermes-agent（265,061★）
-· msitarzewski/agency-agents（169,592★）
-· TauricResearch/TradingAgents（123,332★）
+· NousResearch/hermes-agent（265,271★）
+· msitarzewski/agency-agents（169,727★）
+· TauricResearch/TradingAgents（123,420★）
 
 完整清单（含代价/收益/证据/红线四栏）评论区自取
 https://baoye-web.github.io/solution-radar/
@@ -139,9 +139,9 @@ https://baoye-web.github.io/solution-radar/
 ## weibo
 
 ```
-2026-11-21 今日开源方案雷达（6 条）
+2026-11-22 今日开源方案雷达（6 条）
 
-最值得看：HKUDS/nanobot（50,248★）
+最值得看：HKUDS/nanobot（50,258★）
 Your lightweight open-source personal agent.
 授权：可闭源商用
 → https://github.com/HKUDS/nanobot
