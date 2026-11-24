@@ -1,9 +1,9 @@
-# 2026-11-23 现成方案雷达：6 个方案的实际授权边界
+# 2026-11-24 现成方案雷达：6 个方案的实际授权边界
 
 每天扫一遍 GitHub，把每个方案的**代价、能拿到什么、证据在哪、有什么红线**列清楚。
 今天挑这 6 个说：
 
-## 1. HKUDS/nanobot（50,279★）
+## 1. HKUDS/nanobot（50,295★）
 
 Your lightweight open-source personal agent.
 
@@ -13,7 +13,7 @@ Your lightweight open-source personal agent.
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/HKUDS/nanobot
 
-## 2. codewhale-hq/Codewhale（41,196★）
+## 2. codewhale-hq/Codewhale（41,195★）
 
 An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across sever
 
@@ -23,7 +23,7 @@ An open-source coding agent for your terminal, written in Rust. It works with an
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/codewhale-hq/Codewhale
 
-## 3. maximhq/bifrost（9,963★）
+## 3. maximhq/bifrost（9,988★）
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
@@ -33,7 +33,7 @@ Open-source, high-performance AI gateway that works as your LLM gateway, MCP gat
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/maximhq/bifrost
 
-## 4. thedotmack/claude-mem（119,177★）
+## 4. thedotmack/claude-mem（119,432★）
 
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it
 
@@ -43,7 +43,7 @@ Persistent Context Across Sessions for Every Agent –  Captures everything your
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/thedotmack/claude-mem
 
-## 5. DeusData/codebase-memory-mcp（49,057★）
+## 5. DeusData/codebase-memory-mcp（49,107★）
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with 
 
@@ -53,7 +53,7 @@ Local code intelligence for developers and AI agents. Connect code, docs and inf
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/DeusData/codebase-memory-mcp
 
-## 6. firecrawl/firecrawl-mcp-server（7,886★）
+## 6. firecrawl/firecrawl-mcp-server（7,898★）
 
 Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, cra
 
