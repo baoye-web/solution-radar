@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T11:40:42Z",
+  "generated_at": "2026-11-25T10:32:40Z",
   "topics": [
     "ai-agent",
     "mcp-server",
@@ -13,8 +13,8 @@
       "url": "https://github.com/HKUDS/nanobot",
       "one_liner": "Your lightweight open-source personal agent.",
       "score": 98,
-      "stars": 50295,
-      "forks": 8764,
+      "stars": 50314,
+      "forks": 8763,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -32,8 +32,8 @@
       ],
       "sources": [
         "仓库：HKUDS/nanobot",
-        "Star 50,295 / Fork 8,764",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 50,314 / Fork 8,763",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agent-framework、ai-agent、ai-agents、chatbot、chatops、discord-bot"
@@ -48,9 +48,9 @@
       "url": "https://github.com/unclecode/crawl4ai",
       "one_liner": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a ",
       "score": 97,
-      "stars": 87745,
-      "forks": 9144,
-      "days_since_push": 1,
+      "stars": 87812,
+      "forks": 9154,
+      "days_since_push": 2,
       "language": "Python",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -67,8 +67,8 @@
       ],
       "sources": [
         "仓库：unclecode/crawl4ai",
-        "Star 87,745 / Fork 9,144",
-        "最近提交：2026-11-23（1 天前）",
+        "Star 87,812 / Fork 9,154",
+        "最近提交：2026-11-23（2 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：ai、ai-agents、crawl4ai-cloud、crawler、data-extraction、llm"
@@ -83,8 +83,8 @@
       "url": "https://github.com/zylon-ai/private-gpt",
       "one_liner": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works wi",
       "score": 95,
-      "stars": 57647,
-      "forks": 7628,
+      "stars": 57651,
+      "forks": 7629,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -103,8 +103,8 @@
       ],
       "sources": [
         "仓库：zylon-ai/private-gpt",
-        "Star 57,647 / Fork 7,628",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 57,651 / Fork 7,629",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：ai、ai-tools、on-premise"
@@ -117,10 +117,10 @@
     {
       "name": "codewhale-hq/Codewhale",
       "url": "https://github.com/codewhale-hq/Codewhale",
-      "one_liner": "An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across sever",
+      "one_liner": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxin",
       "score": 94,
-      "stars": 41195,
-      "forks": 3578,
+      "stars": 41202,
+      "forks": 3579,
       "days_since_push": 0,
       "language": "Rust",
       "license_tier": "permissive",
@@ -137,8 +137,8 @@
       ],
       "sources": [
         "仓库：codewhale-hq/Codewhale",
-        "Star 41,195 / Fork 3,578",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 41,202 / Fork 3,579",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Rust",
         "有正式 release，说明有发布纪律",
         "topics：agent-client-protocol、agent-orchestration、ai-agent、ai-coding、cli、coding-agent"
@@ -153,8 +153,8 @@
       "url": "https://github.com/rocketride-org/rocketride-server",
       "one_liner": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publis",
       "score": 94,
-      "stars": 19990,
-      "forks": 8665,
+      "stars": 19987,
+      "forks": 8658,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -172,8 +172,8 @@
       ],
       "sources": [
         "仓库：rocketride-org/rocketride-server",
-        "Star 19,990 / Fork 8,665",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 19,987 / Fork 8,658",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agent-framework、agent-harness、agent-orchestration、agentic-ai、ai-agents、ai-observability"
@@ -188,9 +188,9 @@
       "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
       "one_liner": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili sc",
       "score": 92,
-      "stars": 21538,
-      "forks": 2992,
-      "days_since_push": 3,
+      "stars": 21553,
+      "forks": 2996,
+      "days_since_push": 4,
       "language": "Python",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -207,8 +207,8 @@
       ],
       "sources": [
         "仓库：Evil0ctal/Douyin_TikTok_Download_API",
-        "Star 21,538 / Fork 2,992",
-        "最近提交：2026-11-20（3 天前）",
+        "Star 21,553 / Fork 2,996",
+        "最近提交：2026-11-20（4 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：bilibili、crawler、data-collection、douyin、douyin-api、downloader"
@@ -219,214 +219,12 @@
       "decision": "推荐：可直接进入评估"
     },
     {
-      "name": "maximhq/bifrost",
-      "url": "https://github.com/maximhq/bifrost",
-      "one_liner": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa",
-      "score": 92,
-      "stars": 9988,
-      "forks": 1650,
-      "days_since_push": 0,
-      "language": "Go",
-      "license_tier": "permissive",
-      "license_commercial": "可闭源商用",
-      "license_note": "含专利授权，最被企业接受",
-      "costs": [
-        "需自建/托管：需要自己部署或购买云服务，有持续运维成本"
-      ],
-      "benefits": [
-        "可支撑自主任务执行与编排",
-        "可作为 MCP 服务接入任意客户端",
-        "提供调用链追踪与效果评测能力",
-        "提供程序化调用接口，可嵌入自有系统"
-      ],
-      "sources": [
-        "仓库：maximhq/bifrost",
-        "Star 9,988 / Fork 1,650",
-        "最近提交：2026-11-24（0 天前）",
-        "主语言：Go",
-        "有正式 release，说明有发布纪律",
-        "topics：agent-gateway、ai-gateway、ai-governance、api-gateway、claude-code、coding-agents"
-      ],
-      "risks": [
-        "未发现明显红线，但依赖评估仍需自行验证"
-      ],
-      "decision": "推荐：可直接进入评估"
-    },
-    {
-      "name": "browser-use/browser-use",
-      "url": "https://github.com/browser-use/browser-use",
-      "one_liner": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
-      "score": 91,
-      "stars": 121911,
-      "forks": 13632,
-      "days_since_push": 0,
-      "language": "Python",
-      "license_tier": "permissive",
-      "license_commercial": "可闭源商用",
-      "license_note": "MIT/Apache-2.0/BSD 类，商用无强制开源义务",
-      "costs": [
-        "需自建/托管：需要自己部署或购买云服务，有持续运维成本",
-        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
-      ],
-      "benefits": [
-        "可支撑自主任务执行与编排",
-        "可作为 MCP 服务接入任意客户端",
-        "提供程序化调用接口，可嵌入自有系统"
-      ],
-      "sources": [
-        "仓库：browser-use/browser-use",
-        "Star 121,911 / Fork 13,632",
-        "最近提交：2026-11-24（0 天前）",
-        "主语言：Python",
-        "有正式 release，说明有发布纪律",
-        "topics：ai-agents、ai-tools、browser-agent、browser-automation、browser-use、cdp"
-      ],
-      "risks": [
-        "未发现明显红线，但依赖评估仍需自行验证"
-      ],
-      "decision": "推荐：可直接进入评估"
-    },
-    {
-      "name": "thedotmack/claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "one_liner": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
-      "score": 91,
-      "stars": 119432,
-      "forks": 10378,
-      "days_since_push": 0,
-      "language": "TypeScript",
-      "license_tier": "permissive",
-      "license_commercial": "可闭源商用",
-      "license_note": "含专利授权，最被企业接受",
-      "costs": [
-        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
-      ],
-      "benefits": [
-        "解决知识注入与检索问题",
-        "可支撑自主任务执行与编排",
-        "提供程序化调用接口，可嵌入自有系统"
-      ],
-      "sources": [
-        "仓库：thedotmack/claude-mem",
-        "Star 119,432 / Fork 10,378",
-        "最近提交：2026-11-24（0 天前）",
-        "主语言：TypeScript",
-        "有正式 release，说明有发布纪律",
-        "topics：ai、ai-agents、ai-memory、anthropic、artificial-intelligence、chromadb"
-      ],
-      "risks": [
-        "未发现明显红线，但依赖评估仍需自行验证"
-      ],
-      "decision": "推荐：可直接进入评估"
-    },
-    {
-      "name": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "one_liner": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongSh",
-      "score": 91,
-      "stars": 114400,
-      "forks": 10268,
-      "days_since_push": 1,
-      "language": "Python",
-      "license_tier": "permissive",
-      "license_commercial": "可闭源商用",
-      "license_note": "MIT/Apache-2.0/BSD 类，商用无强制开源义务",
-      "costs": [
-        "需自建/托管：需要自己部署或购买云服务，有持续运维成本",
-        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
-      ],
-      "benefits": [
-        "可支撑自主任务执行与编排",
-        "可作为 MCP 服务接入任意客户端",
-        "提供程序化调用接口，可嵌入自有系统"
-      ],
-      "sources": [
-        "仓库：Panniantong/Agent-Reach",
-        "Star 114,400 / Fork 10,268",
-        "最近提交：2026-11-22（1 天前）",
-        "主语言：Python",
-        "有正式 release，说明有发布纪律",
-        "topics：agent-infrastructure、ai-agent、ai-search、automation、bilibili、claude-code"
-      ],
-      "risks": [
-        "未发现明显红线，但依赖评估仍需自行验证"
-      ],
-      "decision": "推荐：可直接进入评估"
-    },
-    {
-      "name": "google-gemini/gemini-cli",
-      "url": "https://github.com/google-gemini/gemini-cli",
-      "one_liner": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "score": 91,
-      "stars": 109044,
-      "forks": 14987,
-      "days_since_push": 0,
-      "language": "TypeScript",
-      "license_tier": "permissive",
-      "license_commercial": "可闭源商用",
-      "license_note": "含专利授权，最被企业接受",
-      "costs": [
-        "需自建/托管：需要自己部署或购买云服务，有持续运维成本",
-        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
-      ],
-      "benefits": [
-        "可支撑自主任务执行与编排",
-        "可作为 MCP 服务接入任意客户端",
-        "提供程序化调用接口，可嵌入自有系统"
-      ],
-      "sources": [
-        "仓库：google-gemini/gemini-cli",
-        "Star 109,044 / Fork 14,987",
-        "最近提交：2026-11-24（0 天前）",
-        "主语言：TypeScript",
-        "有正式 release，说明有发布纪律",
-        "topics：ai、ai-agents、cli、gemini、gemini-api、mcp-client"
-      ],
-      "risks": [
-        "未发现明显红线，但依赖评估仍需自行验证"
-      ],
-      "decision": "推荐：可直接进入评估"
-    },
-    {
-      "name": "D4Vinci/Scrapling",
-      "url": "https://github.com/D4Vinci/Scrapling",
-      "one_liner": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, jo",
-      "score": 91,
-      "stars": 105432,
-      "forks": 11036,
-      "days_since_push": 0,
-      "language": "Python",
-      "license_tier": "permissive",
-      "license_commercial": "可闭源商用",
-      "license_note": "BSD 三条款",
-      "costs": [
-        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
-      ],
-      "benefits": [
-        "可作为 MCP 服务接入任意客户端",
-        "可承担网页/接口数据采集",
-        "有社区支持，问题可被快速响应"
-      ],
-      "sources": [
-        "仓库：D4Vinci/Scrapling",
-        "Star 105,432 / Fork 11,036",
-        "最近提交：2026-11-23（0 天前）",
-        "主语言：Python",
-        "有正式 release，说明有发布纪律",
-        "topics：ai、ai-scraping、automation、crawler、crawling、crawling-python"
-      ],
-      "risks": [
-        "未发现明显红线，但依赖评估仍需自行验证"
-      ],
-      "decision": "推荐：可直接进入评估"
-    },
-    {
       "name": "xerj-org/xerj",
       "url": "https://github.com/xerj-org/xerj",
       "one_liner": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM",
-      "score": 91,
-      "stars": 20326,
-      "forks": 1329,
+      "score": 92,
+      "stars": 21424,
+      "forks": 1330,
       "days_since_push": 0,
       "language": "Rust",
       "license_tier": "permissive",
@@ -444,11 +242,213 @@
       ],
       "sources": [
         "仓库：xerj-org/xerj",
-        "Star 20,326 / Fork 1,329",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 21,424 / Fork 1,330",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Rust",
         "有正式 release，说明有发布纪律",
         "topics：agent-memory、ai-agents、bm25、claude-code、cli、code-search"
+      ],
+      "risks": [
+        "未发现明显红线，但依赖评估仍需自行验证"
+      ],
+      "decision": "推荐：可直接进入评估"
+    },
+    {
+      "name": "maximhq/bifrost",
+      "url": "https://github.com/maximhq/bifrost",
+      "one_liner": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa",
+      "score": 92,
+      "stars": 10017,
+      "forks": 1654,
+      "days_since_push": 0,
+      "language": "Go",
+      "license_tier": "permissive",
+      "license_commercial": "可闭源商用",
+      "license_note": "含专利授权，最被企业接受",
+      "costs": [
+        "需自建/托管：需要自己部署或购买云服务，有持续运维成本"
+      ],
+      "benefits": [
+        "可支撑自主任务执行与编排",
+        "可作为 MCP 服务接入任意客户端",
+        "提供调用链追踪与效果评测能力",
+        "提供程序化调用接口，可嵌入自有系统"
+      ],
+      "sources": [
+        "仓库：maximhq/bifrost",
+        "Star 10,017 / Fork 1,654",
+        "最近提交：2026-11-25（0 天前）",
+        "主语言：Go",
+        "有正式 release，说明有发布纪律",
+        "topics：agent-gateway、ai-gateway、ai-governance、api-gateway、claude-code、coding-agents"
+      ],
+      "risks": [
+        "未发现明显红线，但依赖评估仍需自行验证"
+      ],
+      "decision": "推荐：可直接进入评估"
+    },
+    {
+      "name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "one_liner": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+      "score": 91,
+      "stars": 121992,
+      "forks": 13645,
+      "days_since_push": 0,
+      "language": "Python",
+      "license_tier": "permissive",
+      "license_commercial": "可闭源商用",
+      "license_note": "MIT/Apache-2.0/BSD 类，商用无强制开源义务",
+      "costs": [
+        "需自建/托管：需要自己部署或购买云服务，有持续运维成本",
+        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
+      ],
+      "benefits": [
+        "可支撑自主任务执行与编排",
+        "可作为 MCP 服务接入任意客户端",
+        "提供程序化调用接口，可嵌入自有系统"
+      ],
+      "sources": [
+        "仓库：browser-use/browser-use",
+        "Star 121,992 / Fork 13,645",
+        "最近提交：2026-11-24（0 天前）",
+        "主语言：Python",
+        "有正式 release，说明有发布纪律",
+        "topics：ai-agents、ai-tools、browser-agent、browser-automation、browser-use、cdp"
+      ],
+      "risks": [
+        "未发现明显红线，但依赖评估仍需自行验证"
+      ],
+      "decision": "推荐：可直接进入评估"
+    },
+    {
+      "name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "one_liner": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it",
+      "score": 91,
+      "stars": 119647,
+      "forks": 10396,
+      "days_since_push": 0,
+      "language": "TypeScript",
+      "license_tier": "permissive",
+      "license_commercial": "可闭源商用",
+      "license_note": "含专利授权，最被企业接受",
+      "costs": [
+        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
+      ],
+      "benefits": [
+        "解决知识注入与检索问题",
+        "可支撑自主任务执行与编排",
+        "提供程序化调用接口，可嵌入自有系统"
+      ],
+      "sources": [
+        "仓库：thedotmack/claude-mem",
+        "Star 119,647 / Fork 10,396",
+        "最近提交：2026-11-25（0 天前）",
+        "主语言：TypeScript",
+        "有正式 release，说明有发布纪律",
+        "topics：ai、ai-agents、ai-memory、anthropic、artificial-intelligence、chromadb"
+      ],
+      "risks": [
+        "未发现明显红线，但依赖评估仍需自行验证"
+      ],
+      "decision": "推荐：可直接进入评估"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "one_liner": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongSh",
+      "score": 91,
+      "stars": 114614,
+      "forks": 10293,
+      "days_since_push": 0,
+      "language": "Python",
+      "license_tier": "permissive",
+      "license_commercial": "可闭源商用",
+      "license_note": "MIT/Apache-2.0/BSD 类，商用无强制开源义务",
+      "costs": [
+        "需自建/托管：需要自己部署或购买云服务，有持续运维成本",
+        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
+      ],
+      "benefits": [
+        "可支撑自主任务执行与编排",
+        "可作为 MCP 服务接入任意客户端",
+        "提供程序化调用接口，可嵌入自有系统"
+      ],
+      "sources": [
+        "仓库：Panniantong/Agent-Reach",
+        "Star 114,614 / Fork 10,293",
+        "最近提交：2026-11-24（0 天前）",
+        "主语言：Python",
+        "有正式 release，说明有发布纪律",
+        "topics：agent-infrastructure、ai-agent、ai-search、automation、bilibili、claude-code"
+      ],
+      "risks": [
+        "未发现明显红线，但依赖评估仍需自行验证"
+      ],
+      "decision": "推荐：可直接进入评估"
+    },
+    {
+      "name": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "one_liner": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "score": 91,
+      "stars": 109090,
+      "forks": 15003,
+      "days_since_push": 0,
+      "language": "TypeScript",
+      "license_tier": "permissive",
+      "license_commercial": "可闭源商用",
+      "license_note": "含专利授权，最被企业接受",
+      "costs": [
+        "需自建/托管：需要自己部署或购买云服务，有持续运维成本",
+        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
+      ],
+      "benefits": [
+        "可支撑自主任务执行与编排",
+        "可作为 MCP 服务接入任意客户端",
+        "提供程序化调用接口，可嵌入自有系统"
+      ],
+      "sources": [
+        "仓库：google-gemini/gemini-cli",
+        "Star 109,090 / Fork 15,003",
+        "最近提交：2026-11-25（0 天前）",
+        "主语言：TypeScript",
+        "有正式 release，说明有发布纪律",
+        "topics：ai、ai-agents、cli、gemini、gemini-api、mcp-client"
+      ],
+      "risks": [
+        "未发现明显红线，但依赖评估仍需自行验证"
+      ],
+      "decision": "推荐：可直接进入评估"
+    },
+    {
+      "name": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "one_liner": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, jo",
+      "score": 91,
+      "stars": 105665,
+      "forks": 11076,
+      "days_since_push": 0,
+      "language": "Python",
+      "license_tier": "permissive",
+      "license_commercial": "可闭源商用",
+      "license_note": "BSD 三条款",
+      "costs": [
+        "规模：万人级项目，文档与社区资源丰富，但也意味着定制成本高"
+      ],
+      "benefits": [
+        "可作为 MCP 服务接入任意客户端",
+        "可承担网页/接口数据采集",
+        "有社区支持，问题可被快速响应"
+      ],
+      "sources": [
+        "仓库：D4Vinci/Scrapling",
+        "Star 105,665 / Fork 11,076",
+        "最近提交：2026-11-25（0 天前）",
+        "主语言：Python",
+        "有正式 release，说明有发布纪律",
+        "topics：ai、ai-scraping、automation、crawler、crawling、crawling-python"
       ],
       "risks": [
         "未发现明显红线，但依赖评估仍需自行验证"
@@ -460,9 +460,9 @@
       "url": "https://github.com/MODSetter/SurfSense",
       "one_liner": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join o",
       "score": 91,
-      "stars": 16933,
-      "forks": 1615,
-      "days_since_push": 0,
+      "stars": 16945,
+      "forks": 1619,
+      "days_since_push": 1,
       "language": "Python",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -478,8 +478,8 @@
       ],
       "sources": [
         "仓库：MODSetter/SurfSense",
-        "Star 16,933 / Fork 1,615",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 16,945 / Fork 1,619",
+        "最近提交：2026-11-24（1 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：air-gapped、document-ai、electron、flashcards、legal-ai、local-ai"
@@ -494,8 +494,8 @@
       "url": "https://github.com/ruvnet/ruflo",
       "one_liner": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build convers",
       "score": 90,
-      "stars": 82348,
-      "forks": 9705,
+      "stars": 82394,
+      "forks": 9706,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -511,8 +511,8 @@
       ],
       "sources": [
         "仓库：ruvnet/ruflo",
-        "Star 82,348 / Fork 9,705",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 82,394 / Fork 9,706",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：agent-memory、agent-orchestration、agentic-ai、agentic-workflow、ai-agents、autonomous-agents"
@@ -527,8 +527,8 @@
       "url": "https://github.com/headroomlabs-ai/headroom",
       "one_liner": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95%",
       "score": 90,
-      "stars": 80707,
-      "forks": 6329,
+      "stars": 80818,
+      "forks": 6340,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -544,8 +544,8 @@
       ],
       "sources": [
         "仓库：headroomlabs-ai/headroom",
-        "Star 80,707 / Fork 6,329",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 80,818 / Fork 6,340",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agent、ai、anthropic、claude-code、compression、context-engineering"
@@ -560,9 +560,9 @@
       "url": "https://github.com/yikart/AiToEarn",
       "one_liner": "Let's use AI to Earn!",
       "score": 90,
-      "stars": 28660,
-      "forks": 4825,
-      "days_since_push": 0,
+      "stars": 28698,
+      "forks": 4840,
+      "days_since_push": 1,
       "language": "TypeScript",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -577,8 +577,8 @@
       ],
       "sources": [
         "仓库：yikart/AiToEarn",
-        "Star 28,660 / Fork 4,825",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 28,698 / Fork 4,840",
+        "最近提交：2026-11-24（1 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：agent-skills、auto-publish、codex-skills、douyin、douyin-api、dsh-plugin"
@@ -593,8 +593,8 @@
       "url": "https://github.com/bojieli/ai-agent-book",
       "one_liner": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
       "score": 89,
-      "stars": 59771,
-      "forks": 7020,
+      "stars": 59898,
+      "forks": 7035,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -610,8 +610,8 @@
       ],
       "sources": [
         "仓库：bojieli/ai-agent-book",
-        "Star 59,771 / Fork 7,020",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 59,898 / Fork 7,035",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agent、agent-memory、ai-agent、book、coding-agent、context-engineering"
@@ -626,9 +626,9 @@
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "one_liner": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with ",
       "score": 89,
-      "stars": 49107,
-      "forks": 4087,
-      "days_since_push": 0,
+      "stars": 49152,
+      "forks": 4089,
+      "days_since_push": 1,
       "language": "C",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -643,8 +643,8 @@
       ],
       "sources": [
         "仓库：DeusData/codebase-memory-mcp",
-        "Star 49,107 / Fork 4,087",
-        "最近提交：2026-11-23（0 天前）",
+        "Star 49,152 / Fork 4,089",
+        "最近提交：2026-11-23（1 天前）",
         "主语言：C",
         "有正式 release，说明有发布纪律",
         "topics：aider、ast、claude-code、code-analysis、code-intelligence、codex"
@@ -659,9 +659,9 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "one_liner": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Cod",
       "score": 89,
-      "stars": 10460,
-      "forks": 908,
-      "days_since_push": 0,
+      "stars": 10892,
+      "forks": 928,
+      "days_since_push": 1,
       "language": "Python",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -677,8 +677,8 @@
       ],
       "sources": [
         "仓库：kajisho5/ffmpeg-skill",
-        "Star 10,460 / Fork 908",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 10,892 / Fork 928",
+        "最近提交：2026-11-24（1 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agent-skills、ai-agents、audio-processing、captions、claude-code、codex"
@@ -693,9 +693,9 @@
       "url": "https://github.com/reactive-resume/reactive-resume",
       "one_liner": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source a",
       "score": 88,
-      "stars": 46037,
-      "forks": 4967,
-      "days_since_push": 4,
+      "stars": 46091,
+      "forks": 4969,
+      "days_since_push": 5,
       "language": "TypeScript",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -710,8 +710,8 @@
       ],
       "sources": [
         "仓库：reactive-resume/reactive-resume",
-        "Star 46,037 / Fork 4,967",
-        "最近提交：2026-11-20（4 天前）",
+        "Star 46,091 / Fork 4,969",
+        "最近提交：2026-11-20（5 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：agent-skills、ai、dsh-plugin、hacktoberfest、javascript、mcp-server"
@@ -726,8 +726,8 @@
       "url": "https://github.com/open-metadata/OpenMetadata",
       "one_liner": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and busine",
       "score": 88,
-      "stars": 15859,
-      "forks": 2541,
+      "stars": 15869,
+      "forks": 2549,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -743,8 +743,8 @@
       ],
       "sources": [
         "仓库：open-metadata/OpenMetadata",
-        "Star 15,859 / Fork 2,541",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 15,869 / Fork 2,549",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：context、context-layer、data-catalog、data-collaboration、data-contracts、data-discovery"
@@ -759,8 +759,8 @@
       "url": "https://github.com/firecrawl/firecrawl-mcp-server",
       "one_liner": "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, cra",
       "score": 88,
-      "stars": 7898,
-      "forks": 946,
+      "stars": 7908,
+      "forks": 948,
       "days_since_push": 0,
       "language": "JavaScript",
       "license_tier": "permissive",
@@ -778,7 +778,7 @@
       ],
       "sources": [
         "仓库：firecrawl/firecrawl-mcp-server",
-        "Star 7,898 / Fork 946",
+        "Star 7,908 / Fork 948",
         "最近提交：2026-11-24（0 天前）",
         "主语言：JavaScript",
         "有正式 release，说明有发布纪律",
@@ -790,12 +790,45 @@
       "decision": "推荐：可直接进入评估"
     },
     {
+      "name": "googleworkspace/cli",
+      "url": "https://github.com/googleworkspace/cli",
+      "one_liner": "Community CLI for Google Workspace APIs.",
+      "score": 87,
+      "stars": 32469,
+      "forks": 2016,
+      "days_since_push": 0,
+      "language": "Rust",
+      "license_tier": "permissive",
+      "license_commercial": "可闭源商用",
+      "license_note": "含专利授权，最被企业接受",
+      "costs": [
+        "需自建/托管：需要自己部署或购买云服务，有持续运维成本"
+      ],
+      "benefits": [
+        "可支撑自主任务执行与编排",
+        "提供程序化调用接口，可嵌入自有系统",
+        "有社区支持，问题可被快速响应"
+      ],
+      "sources": [
+        "仓库：googleworkspace/cli",
+        "Star 32,469 / Fork 2,016",
+        "最近提交：2026-11-24（0 天前）",
+        "主语言：Rust",
+        "有正式 release，说明有发布纪律",
+        "topics：agent-skills、ai-agent、automation、cli、discovery-api、gemini-cli-extension"
+      ],
+      "risks": [
+        "未发现明显红线，但依赖评估仍需自行验证"
+      ],
+      "decision": "推荐：可直接进入评估"
+    },
+    {
       "name": "langchain4j/langchain4j",
       "url": "https://github.com/langchain4j/langchain4j",
       "one_liner": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unif",
       "score": 87,
-      "stars": 13439,
-      "forks": 2703,
+      "stars": 13443,
+      "forks": 2707,
       "days_since_push": 0,
       "language": "Java",
       "license_tier": "permissive",
@@ -812,8 +845,8 @@
       ],
       "sources": [
         "仓库：langchain4j/langchain4j",
-        "Star 13,439 / Fork 2,703",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 13,443 / Fork 2,707",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Java",
         "有正式 release，说明有发布纪律",
         "topics：anthropic、chatgpt、chroma、embeddings、gemini、gpt"
@@ -828,8 +861,8 @@
       "url": "https://github.com/deepset-ai/haystack",
       "one_liner": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modula",
       "score": 86,
-      "stars": 27100,
-      "forks": 3500,
+      "stars": 27104,
+      "forks": 3502,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -845,8 +878,8 @@
       ],
       "sources": [
         "仓库：deepset-ai/haystack",
-        "Star 27,100 / Fork 3,500",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 27,104 / Fork 3,502",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agent-framework、agentic-ai、agentic-rag、agents、ai、ai-agents"
@@ -861,8 +894,8 @@
       "url": "https://github.com/pascalorg/editor",
       "one_liner": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "score": 86,
-      "stars": 25710,
-      "forks": 3205,
+      "stars": 25742,
+      "forks": 3208,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -878,7 +911,7 @@
       ],
       "sources": [
         "仓库：pascalorg/editor",
-        "Star 25,710 / Fork 3,205",
+        "Star 25,742 / Fork 3,208",
         "最近提交：2026-11-24（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
@@ -894,8 +927,8 @@
       "url": "https://github.com/strands-agents/harness-sdk",
       "one_liner": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any ",
       "score": 86,
-      "stars": 9283,
-      "forks": 1561,
+      "stars": 9287,
+      "forks": 1566,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -911,7 +944,7 @@
       ],
       "sources": [
         "仓库：strands-agents/harness-sdk",
-        "Star 9,283 / Fork 1,561",
+        "Star 9,287 / Fork 1,566",
         "最近提交：2026-11-24（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
@@ -929,7 +962,7 @@
       "score": 86,
       "stars": 4154,
       "forks": 441,
-      "days_since_push": 2,
+      "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -946,7 +979,7 @@
       "sources": [
         "仓库：langroid/langroid",
         "Star 4,154 / Fork 441",
-        "最近提交：2026-11-21（2 天前）",
+        "最近提交：2026-11-24（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agents、ai、chatgpt、function-calling、gpt、gpt-4"
@@ -961,8 +994,8 @@
       "url": "https://github.com/earendil-works/pi",
       "one_liner": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "score": 85,
-      "stars": 123639,
-      "forks": 15972,
+      "stars": 123792,
+      "forks": 15995,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -978,8 +1011,8 @@
       ],
       "sources": [
         "仓库：earendil-works/pi",
-        "Star 123,639 / Fork 15,972",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 123,792 / Fork 15,995",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律"
       ],
@@ -993,8 +1026,8 @@
       "url": "https://github.com/nexu-io/open-design",
       "one_liner": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps,",
       "score": 85,
-      "stars": 109259,
-      "forks": 12355,
+      "stars": 109410,
+      "forks": 12363,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -1009,8 +1042,8 @@
       ],
       "sources": [
         "仓库：nexu-io/open-design",
-        "Star 109,259 / Fork 12,355",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 109,410 / Fork 12,363",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：agent-skills、ai-design、byok、claude-code-for-design、claude-design、codex-design"
@@ -1025,7 +1058,7 @@
       "url": "https://github.com/zhayujie/CowAgent",
       "one_liner": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and know",
       "score": 85,
-      "stars": 48060,
+      "stars": 48067,
       "forks": 10447,
       "days_since_push": 0,
       "language": "Python",
@@ -1041,8 +1074,8 @@
       ],
       "sources": [
         "仓库：zhayujie/CowAgent",
-        "Star 48,060 / Fork 10,447",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 48,067 / Fork 10,447",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：ai、ai-agent、ai-agents、chatgpt-on-wechat、claude、claude-code"
@@ -1057,8 +1090,8 @@
       "url": "https://github.com/LibreChat-AI/LibreChat",
       "one_liner": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, ",
       "score": 85,
-      "stars": 47485,
-      "forks": 9791,
+      "stars": 47510,
+      "forks": 9803,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -1073,8 +1106,8 @@
       ],
       "sources": [
         "仓库：LibreChat-AI/LibreChat",
-        "Star 47,485 / Fork 9,791",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 47,510 / Fork 9,803",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：ai、anthropic、artifacts、aws、azure、chatgpt"
@@ -1089,9 +1122,9 @@
       "url": "https://github.com/patchy631/ai-engineering-hub",
       "one_liner": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
       "score": 85,
-      "stars": 42099,
-      "forks": 6727,
-      "days_since_push": 23,
+      "stars": 42122,
+      "forks": 6728,
+      "days_since_push": 24,
       "language": "Jupyter Notebook",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -1106,8 +1139,8 @@
       ],
       "sources": [
         "仓库：patchy631/ai-engineering-hub",
-        "Star 42,099 / Fork 6,727",
-        "最近提交：2026-11-01（23 天前）",
+        "Star 42,122 / Fork 6,728",
+        "最近提交：2026-11-01（24 天前）",
         "主语言：Jupyter Notebook",
         "topics：agents、ai、llms、machine-learning、mcp、rag"
       ],
@@ -1121,8 +1154,8 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "one_liner": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "score": 85,
-      "stars": 38760,
-      "forks": 6321,
+      "stars": 38845,
+      "forks": 6331,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -1137,8 +1170,8 @@
       ],
       "sources": [
         "仓库：HKUDS/Vibe-Trading",
-        "Star 38,760 / Fork 6,321",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 38,845 / Fork 6,331",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：ai-agent、algorithmic-trading、backtesting、fintech、llm、mcp"
@@ -1153,7 +1186,7 @@
       "url": "https://github.com/ccfos/nightingale",
       "one_liner": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
       "score": 84,
-      "stars": 13520,
+      "stars": 13521,
       "forks": 1803,
       "days_since_push": 0,
       "language": "Go",
@@ -1170,8 +1203,8 @@
       ],
       "sources": [
         "仓库：ccfos/nightingale",
-        "Star 13,520 / Fork 1,803",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 13,521 / Fork 1,803",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Go",
         "有正式 release，说明有发布纪律",
         "topics：aiops、alerting、alertmanager、clickhouse、golang、logs"
@@ -1186,8 +1219,8 @@
       "url": "https://github.com/MemTensor/MemOS",
       "one_liner": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with",
       "score": 84,
-      "stars": 12500,
-      "forks": 1132,
+      "stars": 12504,
+      "forks": 1133,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -1203,7 +1236,7 @@
       ],
       "sources": [
         "仓库：MemTensor/MemOS",
-        "Star 12,500 / Fork 1,132",
+        "Star 12,504 / Fork 1,133",
         "最近提交：2026-11-24（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
@@ -1219,9 +1252,9 @@
       "url": "https://github.com/ageerle/ruoyi-ai",
       "one_liner": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, v",
       "score": 84,
-      "stars": 5841,
-      "forks": 1435,
-      "days_since_push": 5,
+      "stars": 5844,
+      "forks": 1436,
+      "days_since_push": 6,
       "language": "Java",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -1236,8 +1269,8 @@
       ],
       "sources": [
         "仓库：ageerle/ruoyi-ai",
-        "Star 5,841 / Fork 1,435",
-        "最近提交：2026-11-19（5 天前）",
+        "Star 5,844 / Fork 1,436",
+        "最近提交：2026-11-19（6 天前）",
         "主语言：Java",
         "有正式 release，说明有发布纪律",
         "topics：agent、ai、knowledge、mcp、rag"
@@ -1252,8 +1285,8 @@
       "url": "https://github.com/aaif-goose/goose",
       "one_liner": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
       "score": 83,
-      "stars": 56926,
-      "forks": 6661,
+      "stars": 56971,
+      "forks": 6666,
       "days_since_push": 0,
       "language": "Rust",
       "license_tier": "permissive",
@@ -1268,8 +1301,8 @@
       ],
       "sources": [
         "仓库：aaif-goose/goose",
-        "Star 56,926 / Fork 6,661",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 56,971 / Fork 6,666",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Rust",
         "有正式 release，说明有发布纪律",
         "topics：acp、ai、ai-agents、mcp"
@@ -1284,9 +1317,9 @@
       "url": "https://github.com/modelcontextprotocol/python-sdk",
       "one_liner": "The official Python SDK for Model Context Protocol servers and clients",
       "score": 83,
-      "stars": 24948,
-      "forks": 4169,
-      "days_since_push": 7,
+      "stars": 24960,
+      "forks": 4173,
+      "days_since_push": 8,
       "language": "Python",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -1300,8 +1333,8 @@
       ],
       "sources": [
         "仓库：modelcontextprotocol/python-sdk",
-        "Star 24,948 / Fork 4,169",
-        "最近提交：2026-11-17（7 天前）",
+        "Star 24,960 / Fork 4,173",
+        "最近提交：2026-11-17（8 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：mcp、mcp-client、mcp-server、python"
@@ -1317,7 +1350,7 @@
       "one_liner": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
       "score": 83,
       "stars": 11006,
-      "forks": 1560,
+      "forks": 1561,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -1333,8 +1366,8 @@
       ],
       "sources": [
         "仓库：mcp-use/mcp-use",
-        "Star 11,006 / Fork 1,560",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 11,006 / Fork 1,561",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：agent-plugins、agentic-framework、ai、apps-sdk、chatgpt、claude-code"
@@ -1349,8 +1382,8 @@
       "url": "https://github.com/mobile-next/mobile-mcp",
       "one_liner": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works ",
       "score": 83,
-      "stars": 10844,
-      "forks": 967,
+      "stars": 10874,
+      "forks": 970,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -1366,8 +1399,8 @@
       ],
       "sources": [
         "仓库：mobile-next/mobile-mcp",
-        "Star 10,844 / Fork 967",
-        "最近提交：2026-11-23（0 天前）",
+        "Star 10,874 / Fork 970",
+        "最近提交：2026-11-24（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：agent、android、android-automation、appium-alternative、claude-code、codex"
@@ -1382,9 +1415,9 @@
       "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
       "one_liner": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ cura",
       "score": 83,
-      "stars": 8861,
-      "forks": 1094,
-      "days_since_push": 1,
+      "stars": 8878,
+      "forks": 1095,
+      "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -1399,8 +1432,8 @@
       ],
       "sources": [
         "仓库：WenyuChiou/awesome-agentic-ai-zh",
-        "Star 8,861 / Fork 1,094",
-        "最近提交：2026-11-23（1 天前）",
+        "Star 8,878 / Fork 1,095",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agentic-ai、agentic-workflows、ai-agent、ai-agents、awesome-list、chinese-llm"
@@ -1415,8 +1448,8 @@
       "url": "https://github.com/HolmesGPT/holmesgpt",
       "one_liner": "SRE Agent - CNCF Sandbox Project",
       "score": 83,
-      "stars": 3975,
-      "forks": 602,
+      "stars": 3984,
+      "forks": 604,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -1432,8 +1465,8 @@
       ],
       "sources": [
         "仓库：HolmesGPT/holmesgpt",
-        "Star 3,975 / Fork 602",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 3,984 / Fork 604",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：aiops、chatbot、chatops、devops、devops-tools、incident"
@@ -1448,8 +1481,8 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "one_liner": "The agent that grows with you",
       "score": 82,
-      "stars": 265764,
-      "forks": 60176,
+      "stars": 265993,
+      "forks": 60294,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -1463,8 +1496,8 @@
       ],
       "sources": [
         "仓库：NousResearch/hermes-agent",
-        "Star 265,764 / Fork 60,176",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 265,993 / Fork 60,294",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：ai、ai-agent、ai-agents、anthropic、chatgpt、claude"
@@ -1479,9 +1512,9 @@
       "url": "https://github.com/msitarzewski/agency-agents",
       "one_liner": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to rea",
       "score": 82,
-      "stars": 170003,
-      "forks": 27619,
-      "days_since_push": 15,
+      "stars": 170173,
+      "forks": 27652,
+      "days_since_push": 16,
       "language": "Shell",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -1496,8 +1529,8 @@
       ],
       "sources": [
         "仓库：msitarzewski/agency-agents",
-        "Star 170,003 / Fork 27,619",
-        "最近提交：2026-11-09（15 天前）",
+        "Star 170,173 / Fork 27,652",
+        "最近提交：2026-11-09（16 天前）",
         "主语言：Shell"
       ],
       "risks": [
@@ -1510,8 +1543,8 @@
       "url": "https://github.com/can1357/oh-my-pi",
       "one_liner": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
       "score": 82,
-      "stars": 39774,
-      "forks": 4596,
+      "stars": 39847,
+      "forks": 4613,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -1526,8 +1559,8 @@
       ],
       "sources": [
         "仓库：can1357/oh-my-pi",
-        "Star 39,774 / Fork 4,596",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 39,847 / Fork 4,613",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：ai-agent、ai-coding-agent、anthropic、bun、claude、cli"
@@ -1542,8 +1575,8 @@
       "url": "https://github.com/CopilotKit/CopilotKit",
       "one_liner": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
       "score": 82,
-      "stars": 38930,
-      "forks": 4848,
+      "stars": 38964,
+      "forks": 4851,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "permissive",
@@ -1558,7 +1591,7 @@
       ],
       "sources": [
         "仓库：CopilotKit/CopilotKit",
-        "Star 38,930 / Fork 4,848",
+        "Star 38,964 / Fork 4,851",
         "最近提交：2026-11-24（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
@@ -1574,9 +1607,9 @@
       "url": "https://github.com/musistudio/claude-code-router",
       "one_liner": "One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay full",
       "score": 82,
-      "stars": 38347,
-      "forks": 3234,
-      "days_since_push": 3,
+      "stars": 38357,
+      "forks": 3236,
+      "days_since_push": 4,
       "language": "TypeScript",
       "license_tier": "permissive",
       "license_commercial": "可闭源商用",
@@ -1590,8 +1623,8 @@
       ],
       "sources": [
         "仓库：musistudio/claude-code-router",
-        "Star 38,347 / Fork 3,234",
-        "最近提交：2026-11-21（3 天前）",
+        "Star 38,357 / Fork 3,236",
+        "最近提交：2026-11-21（4 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律"
       ],
@@ -1605,8 +1638,8 @@
       "url": "https://github.com/agentscope-ai/QwenPaw",
       "one_liner": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps wit",
       "score": 82,
-      "stars": 38161,
-      "forks": 3309,
+      "stars": 38191,
+      "forks": 3311,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "permissive",
@@ -1621,43 +1654,11 @@
       ],
       "sources": [
         "仓库：agentscope-ai/QwenPaw",
-        "Star 38,161 / Fork 3,309",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 38,191 / Fork 3,311",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agent、agent-harness、agentscope、ai-agent、ai-agents、chatbot"
-      ],
-      "risks": [
-        "未发现明显红线，但依赖评估仍需自行验证"
-      ],
-      "decision": "推荐：可直接进入评估"
-    },
-    {
-      "name": "agentscope-ai/agentscope",
-      "url": "https://github.com/agentscope-ai/agentscope",
-      "one_liner": "Build and run agents you can see, understand and trust.",
-      "score": 82,
-      "stars": 36616,
-      "forks": 3918,
-      "days_since_push": 0,
-      "language": "Python",
-      "license_tier": "permissive",
-      "license_commercial": "可闭源商用",
-      "license_note": "含专利授权，最被企业接受",
-      "costs": [
-        "许可证：宽松，可闭源商用；无明显基础设施依赖"
-      ],
-      "benefits": [
-        "可支撑自主任务执行与编排",
-        "可作为 MCP 服务接入任意客户端"
-      ],
-      "sources": [
-        "仓库：agentscope-ai/agentscope",
-        "Star 36,616 / Fork 3,918",
-        "最近提交：2026-11-24（0 天前）",
-        "主语言：Python",
-        "有正式 release，说明有发布纪律",
-        "topics：agent、chatbot、large-language-models、llm、llm-agent、mcp"
       ],
       "risks": [
         "未发现明显红线，但依赖评估仍需自行验证"
@@ -1669,8 +1670,8 @@
       "url": "https://github.com/n8n-io/n8n",
       "one_liner": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host ",
       "score": 76,
-      "stars": 211938,
-      "forks": 61640,
+      "stars": 212082,
+      "forks": 61656,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "source-available",
@@ -1688,8 +1689,8 @@
       ],
       "sources": [
         "仓库：n8n-io/n8n",
-        "Star 211,938 / Fork 61,640",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 212,082 / Fork 61,656",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：ai、apis、automation、cli、data-flow、development"
@@ -1704,8 +1705,8 @@
       "url": "https://github.com/langgenius/dify",
       "one_liner": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cl",
       "score": 76,
-      "stars": 161818,
-      "forks": 25547,
+      "stars": 161875,
+      "forks": 25551,
       "days_since_push": 0,
       "language": "Python",
       "license_tier": "source-available",
@@ -1723,8 +1724,8 @@
       ],
       "sources": [
         "仓库：langgenius/dify",
-        "Star 161,818 / Fork 25,547",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 161,875 / Fork 25,551",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agent、agentic-ai、agentic-framework、agentic-workflow、ai、automation"
@@ -1739,8 +1740,8 @@
       "url": "https://github.com/koala73/worldmonitor",
       "one_liner": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracki",
       "score": 66,
-      "stars": 91133,
-      "forks": 14146,
+      "stars": 91162,
+      "forks": 14157,
       "days_since_push": 0,
       "language": "TypeScript",
       "license_tier": "copyleft-strong",
@@ -1756,8 +1757,8 @@
       ],
       "sources": [
         "仓库：koala73/worldmonitor",
-        "Star 91,133 / Fork 14,146",
-        "最近提交：2026-11-24（0 天前）",
+        "Star 91,162 / Fork 14,157",
+        "最近提交：2026-11-25（0 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：agent、ai、dashboard、gemini-cli-extension、geopolitics、mcp"
@@ -1772,9 +1773,9 @@
       "url": "https://github.com/opendatalab/MinerU",
       "one_liner": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "score": 58,
-      "stars": 84263,
-      "forks": 6960,
-      "days_since_push": 1,
+      "stars": 84316,
+      "forks": 6962,
+      "days_since_push": 2,
       "language": "Python",
       "license_tier": "custom",
       "license_commercial": "需人工核对",
@@ -1789,8 +1790,8 @@
       ],
       "sources": [
         "仓库：opendatalab/MinerU",
-        "Star 84,263 / Fork 6,960",
-        "最近提交：2026-11-22（1 天前）",
+        "Star 84,316 / Fork 6,962",
+        "最近提交：2026-11-22（2 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：ai4science、document-analysis、docx、extract-data、layout-analysis、ocr"
@@ -1805,9 +1806,9 @@
       "url": "https://github.com/adongwanai/AgentGuide",
       "one_liner": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行",
       "score": 54,
-      "stars": 12244,
+      "stars": 12264,
       "forks": 1157,
-      "days_since_push": 19,
+      "days_since_push": 20,
       "language": "MDX",
       "license_tier": "other",
       "license_commercial": "需自行核对",
@@ -1823,8 +1824,8 @@
       ],
       "sources": [
         "仓库：adongwanai/AgentGuide",
-        "Star 12,244 / Fork 1,157",
-        "最近提交：2026-11-05（19 天前）",
+        "Star 12,264 / Fork 1,157",
+        "最近提交：2026-11-05（20 天前）",
         "主语言：MDX",
         "topics：agentic-rl、agenticrag、ai-agent、claude-code、crewai、graphrag"
       ],
@@ -1838,9 +1839,9 @@
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "one_liner": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, Notio",
       "score": 48,
-      "stars": 144835,
+      "stars": 144847,
       "forks": 34632,
-      "days_since_push": 42,
+      "days_since_push": 43,
       "language": null,
       "license_tier": "copyleft-strong",
       "license_commercial": "分发须开源",
@@ -1855,8 +1856,8 @@
       ],
       "sources": [
         "仓库：x1xhlol/system-prompts-and-models-of-ai-tools",
-        "Star 144,835 / Fork 34,632",
-        "最近提交：2026-10-12（42 天前）",
+        "Star 144,847 / Fork 34,632",
+        "最近提交：2026-10-12（43 天前）",
         "topics：ai、bolt、cluely、copilot、cursor、cursorai"
       ],
       "risks": [
@@ -1869,9 +1870,9 @@
       "url": "https://github.com/openbq-org/OpenBB",
       "one_liner": "Open Data Platform for analysts, quants and AI agents.",
       "score": 46,
-      "stars": 75692,
-      "forks": 7897,
-      "days_since_push": 5,
+      "stars": 75719,
+      "forks": 7900,
+      "days_since_push": 6,
       "language": "Python",
       "license_tier": "custom",
       "license_commercial": "需人工核对",
@@ -1885,8 +1886,8 @@
       ],
       "sources": [
         "仓库：openbq-org/OpenBB",
-        "Star 75,692 / Fork 7,897",
-        "最近提交：2026-11-18（5 天前）",
+        "Star 75,719 / Fork 7,900",
+        "最近提交：2026-11-18（6 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：ai、crypto、derivatives、economics、equity、finance"
@@ -1902,8 +1903,8 @@
       "one_liner": "A programming framework for agentic AI",
       "score": 38,
       "stars": 61968,
-      "forks": 9412,
-      "days_since_push": 12,
+      "forks": 9415,
+      "days_since_push": 13,
       "language": "Python",
       "license_tier": "other",
       "license_commercial": "需自行核对",
@@ -1917,8 +1918,8 @@
       ],
       "sources": [
         "仓库：microsoft/autogen",
-        "Star 61,968 / Fork 9,412",
-        "最近提交：2026-11-12（12 天前）",
+        "Star 61,968 / Fork 9,415",
+        "最近提交：2026-11-12（13 天前）",
         "主语言：Python",
         "有正式 release，说明有发布纪律",
         "topics：agentic、agentic-agi、agents、ai、autogen、autogen-ecosystem"
@@ -1933,9 +1934,9 @@
       "url": "https://github.com/karpathy/autoresearch",
       "one_liner": "AI agents running research on single-GPU nanochat training automatically",
       "score": 23,
-      "stars": 100519,
-      "forks": 13800,
-      "days_since_push": 243,
+      "stars": 100581,
+      "forks": 13803,
+      "days_since_push": 244,
       "language": "Python",
       "license_tier": "none",
       "license_commercial": "无许可证=保留所有权利",
@@ -1951,8 +1952,8 @@
       ],
       "sources": [
         "仓库：karpathy/autoresearch",
-        "Star 100,519 / Fork 13,800",
-        "最近提交：2026-03-26（243 天前）",
+        "Star 100,581 / Fork 13,803",
+        "最近提交：2026-03-26（244 天前）",
         "主语言：Python"
       ],
       "risks": [
@@ -1965,9 +1966,9 @@
       "url": "https://github.com/liyupi/codefather",
       "one_liner": "程序员鱼皮的编程宝典 ⭐️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI Agent开发学习路线等。提供编程入门教程、A",
       "score": 21,
-      "stars": 9098,
+      "stars": 9102,
       "forks": 1363,
-      "days_since_push": 136,
+      "days_since_push": 137,
       "language": "TypeScript",
       "license_tier": "none",
       "license_commercial": "无许可证=保留所有权利",
@@ -1980,8 +1981,8 @@
       ],
       "sources": [
         "仓库：liyupi/codefather",
-        "Star 9,098 / Fork 1,363",
-        "最近提交：2026-07-11（136 天前）",
+        "Star 9,102 / Fork 1,363",
+        "最近提交：2026-07-11（137 天前）",
         "主语言：TypeScript",
         "有正式 release，说明有发布纪律",
         "topics：ai、ai-agents、algorithm、backend、cpp、frontend"

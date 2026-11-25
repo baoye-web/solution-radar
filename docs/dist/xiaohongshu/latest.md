@@ -1,4 +1,4 @@
-选型踩坑｜2026-11-24 一次说清开源方案的授权边界
+选型踩坑｜2026-11-25 一次说清开源方案的授权边界
 
 扫了 300 个仓库，挑 6 个说透。
 很多人看 star 选型，其实最容易翻车的是授权。
@@ -9,9 +9,9 @@
 · x1xhlol/system-prompts-and-models-of-ai-tools → 分发须开源
 
 ✅ 这几个可以放心用：
-· NousResearch/hermes-agent（265,764★）
-· msitarzewski/agency-agents（170,003★）
-· earendil-works/pi（123,639★）
+· NousResearch/hermes-agent（265,993★）
+· msitarzewski/agency-agents（170,173★）
+· earendil-works/pi（123,792★）
 
 完整清单（含代价/收益/证据/红线四栏）评论区自取
 https://baoye-web.github.io/solution-radar/

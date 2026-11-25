@@ -1,4 +1,4 @@
-HKUDS/nanobot · 50,295★
+HKUDS/nanobot · 50,314★
 
 Your lightweight open-source personal agent.
 
@@ -9,9 +9,9 @@ Your lightweight open-source personal agent.
 
 ---
 
-codewhale-hq/Codewhale · 41,195★
+codewhale-hq/Codewhale · 41,202★
 
-An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across sever
+Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxin
 
 许可证：可商用
 推荐：可直接进入评估
@@ -20,7 +20,7 @@ An open-source coding agent for your terminal, written in Rust. It works with an
 
 ---
 
-maximhq/bifrost · 9,988★
+maximhq/bifrost · 10,017★
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
