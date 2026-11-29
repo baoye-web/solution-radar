@@ -1,4 +1,4 @@
-HKUDS/nanobot · 50,409★
+HKUDS/nanobot · 50,426★
 
 Your lightweight open-source personal agent.
 
@@ -20,7 +20,7 @@ Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-a
 
 ---
 
-maximhq/bifrost · 10,082★
+maximhq/bifrost · 10,100★
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
