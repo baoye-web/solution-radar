@@ -1,4 +1,4 @@
-HKUDS/nanobot · 50,482★
+HKUDS/nanobot · 50,506★
 
 Your lightweight open-source personal agent.
 
@@ -9,7 +9,18 @@ Your lightweight open-source personal agent.
 
 ---
 
-codewhale-hq/Codewhale · 41,217★
+LibreChat-AI/LibreChat · 47,767★
+
+The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
+
+许可证：可商用
+推荐：可直接进入评估
+
+→ https://github.com/LibreChat-AI/LibreChat
+
+---
+
+codewhale-hq/Codewhale · 41,216★
 
 Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxin
 
@@ -17,14 +28,3 @@ Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-a
 推荐：可直接进入评估
 
 → https://github.com/codewhale-hq/Codewhale
-
----
-
-maximhq/bifrost · 10,139★
-
-Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
-
-许可证：可商用
-推荐：可直接进入评估
-
-→ https://github.com/maximhq/bifrost
