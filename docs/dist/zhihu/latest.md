@@ -1,9 +1,9 @@
-# 2026-12-04 现成方案雷达：6 个方案的实际授权边界
+# 2026-12-05 现成方案雷达：6 个方案的实际授权边界
 
 每天扫一遍 GitHub，把每个方案的**代价、能拿到什么、证据在哪、有什么红线**列清楚。
 今天挑这 6 个说：
 
-## 1. HKUDS/nanobot（50,535★）
+## 1. HKUDS/nanobot（50,557★）
 
 Your lightweight open-source personal agent.
 
@@ -13,7 +13,7 @@ Your lightweight open-source personal agent.
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/HKUDS/nanobot
 
-## 2. LibreChat-AI/LibreChat（47,810★）
+## 2. LibreChat-AI/LibreChat（47,853★）
 
 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
 
@@ -23,7 +23,7 @@ The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/LibreChat-AI/LibreChat
 
-## 3. codewhale-hq/Codewhale（41,213★）
+## 3. codewhale-hq/Codewhale（41,211★）
 
 Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxin
 
@@ -33,7 +33,7 @@ Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-a
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/codewhale-hq/Codewhale
 
-## 4. maximhq/bifrost（10,199★）
+## 4. maximhq/bifrost（10,217★）
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
@@ -43,7 +43,7 @@ Open-source, high-performance AI gateway that works as your LLM gateway, MCP gat
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/maximhq/bifrost
 
-## 5. DeusData/codebase-memory-mcp（49,571★）
+## 5. DeusData/codebase-memory-mcp（49,619★）
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with 
 
@@ -53,15 +53,15 @@ Local code intelligence for developers and AI agents. Connect code, docs and inf
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/DeusData/codebase-memory-mcp
 
-## 6. firecrawl/firecrawl-mcp-server（7,986★）
+## 6. open-metadata/OpenMetadata（15,959★）
 
-Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, cra
+The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and busine
 
-- **授权边界**：可闭源商用 — MIT/Apache-2.0/BSD 类，商用无强制开源义务
+- **授权边界**：可闭源商用 — 含专利授权，最被企业接受
 - **主要代价**：需自建/托管：需要自己部署或购买云服务，有持续运维成本
-- **能拿到什么**：可支撑自主任务执行与编排
+- **能拿到什么**：可作为 MCP 服务接入任意客户端
 - **结论**：推荐：可直接进入评估
-- 链接：https://github.com/firecrawl/firecrawl-mcp-server
+- 链接：https://github.com/open-metadata/OpenMetadata
 
 ---
 
