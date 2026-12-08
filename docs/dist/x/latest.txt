@@ -1,4 +1,4 @@
-HKUDS/nanobot · 50,602★
+HKUDS/nanobot · 50,631★
 
 Your lightweight open-source personal agent.
 
@@ -9,7 +9,7 @@ Your lightweight open-source personal agent.
 
 ---
 
-LibreChat-AI/LibreChat · 47,914★
+LibreChat-AI/LibreChat · 47,968★
 
 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
 
@@ -20,7 +20,7 @@ The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi
 
 ---
 
-codewhale-hq/Codewhale · 41,217★
+codewhale-hq/Codewhale · 41,224★
 
 Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxin
 
