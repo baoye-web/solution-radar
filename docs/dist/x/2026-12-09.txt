@@ -1,0 +1,30 @@
+HKUDS/nanobot · 50,653★
+
+Your lightweight open-source personal agent.
+
+许可证：可商用
+推荐：可直接进入评估
+
+→ https://github.com/HKUDS/nanobot
+
+---
+
+LibreChat-AI/LibreChat · 48,020★
+
+The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
+
+许可证：可商用
+推荐：可直接进入评估
+
+→ https://github.com/LibreChat-AI/LibreChat
+
+---
+
+codewhale-hq/Codewhale · 41,233★
+
+Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxin
+
+许可证：可商用
+推荐：可直接进入评估
+
+→ https://github.com/codewhale-hq/Codewhale
