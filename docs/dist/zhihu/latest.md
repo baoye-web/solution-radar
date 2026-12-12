@@ -1,9 +1,9 @@
-# 2026-12-11 现成方案雷达：6 个方案的实际授权边界
+# 2026-12-12 现成方案雷达：6 个方案的实际授权边界
 
 每天扫一遍 GitHub，把每个方案的**代价、能拿到什么、证据在哪、有什么红线**列清楚。
 今天挑这 6 个说：
 
-## 1. HKUDS/nanobot（50,696★）
+## 1. HKUDS/nanobot（50,714★）
 
 Your lightweight open-source personal agent.
 
@@ -13,7 +13,7 @@ Your lightweight open-source personal agent.
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/HKUDS/nanobot
 
-## 2. LibreChat-AI/LibreChat（48,111★）
+## 2. LibreChat-AI/LibreChat（48,128★）
 
 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
 
@@ -23,7 +23,7 @@ The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/LibreChat-AI/LibreChat
 
-## 3. codewhale-hq/Codewhale（41,244★）
+## 3. codewhale-hq/Codewhale（41,245★）
 
 Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxin
 
@@ -33,7 +33,7 @@ Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-a
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/codewhale-hq/Codewhale
 
-## 4. maximhq/bifrost（10,356★）
+## 4. maximhq/bifrost（10,379★）
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
@@ -43,7 +43,7 @@ Open-source, high-performance AI gateway that works as your LLM gateway, MCP gat
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/maximhq/bifrost
 
-## 5. DeusData/codebase-memory-mcp（49,923★）
+## 5. DeusData/codebase-memory-mcp（49,947★）
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with 
 
@@ -53,7 +53,7 @@ Local code intelligence for developers and AI agents. Connect code, docs and inf
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/DeusData/codebase-memory-mcp
 
-## 6. open-metadata/OpenMetadata（16,017★）
+## 6. open-metadata/OpenMetadata（16,023★）
 
 The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and busine
 
