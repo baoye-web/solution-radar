@@ -1,9 +1,9 @@
-# 2026-12-23 现成方案雷达：6 个方案的实际授权边界
+# 2026-12-24 现成方案雷达：6 个方案的实际授权边界
 
 每天扫一遍 GitHub，把每个方案的**代价、能拿到什么、证据在哪、有什么红线**列清楚。
 今天挑这 6 个说：
 
-## 1. HKUDS/nanobot（50,941★）
+## 1. HKUDS/nanobot（50,964★）
 
 Your lightweight open-source personal agent.
 
@@ -13,7 +13,7 @@ Your lightweight open-source personal agent.
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/HKUDS/nanobot
 
-## 2. LibreChat-AI/LibreChat（48,512★）
+## 2. LibreChat-AI/LibreChat（48,553★）
 
 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
 
@@ -23,9 +23,9 @@ The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/LibreChat-AI/LibreChat
 
-## 3. codewhale-hq/Codewhale（41,310★）
+## 3. codewhale-hq/Codewhale（41,313★）
 
-Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxin
+Open-source agent for terminal, web, and desktop. Contributions always welcome!
 
 - **授权边界**：可闭源商用 — MIT/Apache-2.0/BSD 类，商用无强制开源义务
 - **主要代价**：许可证：宽松，可闭源商用；无明显基础设施依赖
@@ -33,7 +33,7 @@ Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-a
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/codewhale-hq/Codewhale
 
-## 4. maximhq/bifrost（10,624★）
+## 4. maximhq/bifrost（10,644★）
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
@@ -43,7 +43,7 @@ Open-source, high-performance AI gateway that works as your LLM gateway, MCP gat
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/maximhq/bifrost
 
-## 5. DeusData/codebase-memory-mcp（50,288★）
+## 5. DeusData/codebase-memory-mcp（50,331★）
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with 
 
@@ -53,7 +53,7 @@ Local code intelligence for developers and AI agents. Connect code, docs and inf
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/DeusData/codebase-memory-mcp
 
-## 6. career-ops-hq/career-ops（90,163★）
+## 6. career-ops-hq/career-ops（90,359★）
 
 Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of 
 
