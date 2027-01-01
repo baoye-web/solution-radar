@@ -1,6 +1,6 @@
-2026-12-17 今日开源方案雷达（6 条）
+2027-01-01 今日开源方案雷达（6 条）
 
-最值得看：HKUDS/nanobot（50,817★）
+最值得看：HKUDS/nanobot（51,164★）
 Your lightweight open-source personal agent.
 授权：可闭源商用
 → https://github.com/HKUDS/nanobot
