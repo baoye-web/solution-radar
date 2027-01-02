@@ -1,4 +1,4 @@
-选型踩坑｜2027-01-01 一次说清开源方案的授权边界
+选型踩坑｜2027-01-02 一次说清开源方案的授权边界
 
 扫了 301 个仓库，挑 6 个说透。
 很多人看 star 选型，其实最容易翻车的是授权。
@@ -9,9 +9,9 @@
 · langgenius/dify → 商用受限
 
 ✅ 这几个可以放心用：
-· Panniantong/Agent-Reach（131,899★）
-· earendil-works/pi（130,966★）
-· thedotmack/claude-mem（124,819★）
+· Panniantong/Agent-Reach（132,367★）
+· earendil-works/pi（131,136★）
+· thedotmack/claude-mem（124,925★）
 
 完整清单（含代价/收益/证据/红线四栏）评论区自取
 https://baoye-web.github.io/solution-radar/

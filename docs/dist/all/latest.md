@@ -1,10 +1,10 @@
-# 2027-01-01 分发包
+# 2027-01-02 分发包
 
 
 ## x
 
 ```
-HKUDS/nanobot · 51,164★
+HKUDS/nanobot · 51,185★
 
 Your lightweight open-source personal agent.
 
@@ -15,7 +15,7 @@ Your lightweight open-source personal agent.
 
 ---
 
-LibreChat-AI/LibreChat · 48,808★
+LibreChat-AI/LibreChat · 48,834★
 
 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
 
@@ -26,7 +26,7 @@ The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi
 
 ---
 
-codewhale-hq/Codewhale · 41,314★
+codewhale-hq/Codewhale · 41,319★
 
 Open-source agent for terminal, web, and desktop. Contributions always welcome!
 
@@ -40,12 +40,12 @@ Open-source agent for terminal, web, and desktop. Contributions always welcome!
 ## zhihu
 
 ```
-# 2027-01-01 现成方案雷达：6 个方案的实际授权边界
+# 2027-01-02 现成方案雷达：6 个方案的实际授权边界
 
 每天扫一遍 GitHub，把每个方案的**代价、能拿到什么、证据在哪、有什么红线**列清楚。
 今天挑这 6 个说：
 
-## 1. HKUDS/nanobot（51,164★）
+## 1. HKUDS/nanobot（51,185★）
 
 Your lightweight open-source personal agent.
 
@@ -55,7 +55,7 @@ Your lightweight open-source personal agent.
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/HKUDS/nanobot
 
-## 2. LibreChat-AI/LibreChat（48,808★）
+## 2. LibreChat-AI/LibreChat（48,834★）
 
 The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu
 
@@ -65,7 +65,7 @@ The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/LibreChat-AI/LibreChat
 
-## 3. codewhale-hq/Codewhale（41,314★）
+## 3. codewhale-hq/Codewhale（41,319★）
 
 Open-source agent for terminal, web, and desktop. Contributions always welcome!
 
@@ -75,7 +75,7 @@ Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/codewhale-hq/Codewhale
 
-## 4. maximhq/bifrost（10,792★）
+## 4. maximhq/bifrost（10,804★）
 
 Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compa
 
@@ -85,7 +85,7 @@ Open-source, high-performance AI gateway that works as your LLM gateway, MCP gat
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/maximhq/bifrost
 
-## 5. DeusData/codebase-memory-mcp（50,530★）
+## 5. DeusData/codebase-memory-mcp（50,550★）
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with 
 
@@ -95,7 +95,7 @@ Local code intelligence for developers and AI agents. Connect code, docs and inf
 - **结论**：推荐：可直接进入评估
 - 链接：https://github.com/DeusData/codebase-memory-mcp
 
-## 6. career-ops-hq/career-ops（92,084★）
+## 6. career-ops-hq/career-ops（92,335★）
 
 Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of 
 
@@ -116,7 +116,7 @@ Open-source AI job search agent and job finder with a shared map of who's hiring
 ## xiaohongshu
 
 ```
-选型踩坑｜2027-01-01 一次说清开源方案的授权边界
+选型踩坑｜2027-01-02 一次说清开源方案的授权边界
 
 扫了 301 个仓库，挑 6 个说透。
 很多人看 star 选型，其实最容易翻车的是授权。
@@ -127,9 +127,9 @@ Open-source AI job search agent and job finder with a shared map of who's hiring
 · langgenius/dify → 商用受限
 
 ✅ 这几个可以放心用：
-· Panniantong/Agent-Reach（131,899★）
-· earendil-works/pi（130,966★）
-· thedotmack/claude-mem（124,819★）
+· Panniantong/Agent-Reach（132,367★）
+· earendil-works/pi（131,136★）
+· thedotmack/claude-mem（124,925★）
 
 完整清单（含代价/收益/证据/红线四栏）评论区自取
 https://baoye-web.github.io/solution-radar/
@@ -139,9 +139,9 @@ https://baoye-web.github.io/solution-radar/
 ## weibo
 
 ```
-2027-01-01 今日开源方案雷达（6 条）
+2027-01-02 今日开源方案雷达（6 条）
 
-最值得看：HKUDS/nanobot（51,164★）
+最值得看：HKUDS/nanobot（51,185★）
 Your lightweight open-source personal agent.
 授权：可闭源商用
 → https://github.com/HKUDS/nanobot
